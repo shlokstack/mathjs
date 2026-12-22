@@ -96,7 +96,7 @@ export const createErf = /* #__PURE__ */ factory(name, dependencies, ({ typed })
       xden = (xden + Q[1][i]) * y
     }
     const result = (xnum + P[1][7]) / (xden + Q[1][7])
-    const ysq = parseInt(y * 16) / 16
+    const ysq = Number.parseInt(y * 16) / 16
     const del = (y - ysq) * (y + ysq)
     return Math.exp(-ysq * ysq) * Math.exp(-del) * result
   }
