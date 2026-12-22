@@ -55,7 +55,7 @@ export const createZeta = /* #__PURE__ */ factory(name, dependencies, ({ typed, 
       return createValue(-0.5)
     }
     if (equal(s, 1)) {
-      return createValue(NaN)
+      return createValue(Number.NaN)
     }
     if (!isBounded(s)) {
       return isNegative(s) ? createValue(NaN) : createValue(1)
