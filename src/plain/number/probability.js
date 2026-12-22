@@ -8,7 +8,7 @@ export function gammaNumber (n) {
 
   if (isInteger(n)) {
     if (n <= 0) {
-      return Number.isFinite(n) ? Infinity : NaN
+      return Number.isFinite(n) ? Infinity : Number.NaN
     }
 
     if (n > 171) {
