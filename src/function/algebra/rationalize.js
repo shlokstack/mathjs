@@ -589,7 +589,7 @@ export const createRationalize = /* #__PURE__ */ factory(name, dependencies, ({
           maxExpo = Math.max(1, maxExpo)
         }
       } else if (tp === 'ConstantNode') {
-        const valor = parseFloat(node.value)
+        const valor = Number.parseFloat(node.value)
         if (noPai === null) {
           coefficients[0] = valor
           return
