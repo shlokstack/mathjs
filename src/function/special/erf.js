@@ -122,7 +122,7 @@ export const createErf = /* #__PURE__ */ factory(name, dependencies, ({ typed })
     }
     let result = ysq * (xnum + P[2][4]) / (xden + Q[2][4])
     result = (SQRPI - result) / y
-    ysq = parseInt(y * 16) / 16
+    ysq = Number.parseInt(y * 16) / 16
     const del = (y - ysq) * (y + ysq)
     return Math.exp(-ysq * ysq) * Math.exp(-del) * result
   }
