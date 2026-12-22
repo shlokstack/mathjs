@@ -73,7 +73,7 @@ export const createZeta = /* #__PURE__ */ factory(name, dependencies, ({ typed, 
       return new Complex(-0.5)
     }
     if (s.re === 1) {
-      return new Complex(NaN, NaN)
+      return new Complex(Number.NaN, Number.NaN)
     }
     if (s.re === Infinity && s.im === 0) {
       return new Complex(1)
