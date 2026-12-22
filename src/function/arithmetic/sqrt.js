@@ -60,7 +60,7 @@ export const createSqrt = /* #__PURE__ */ factory(name, dependencies, ({ config,
    * @private
    */
   function _sqrtNumber (x) {
-    if (isNaN(x)) {
+    if (Number.isNaN(x)) {
       return NaN
     } else if (x >= 0 || config.predictable) {
       return Math.sqrt(x)
