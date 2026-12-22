@@ -175,7 +175,7 @@ export const createSimplifyConstant = /* #__PURE__ */ factory(name, dependencies
         }
         return fraction(s)
       } else {
-        const n = parseFloat(s)
+        const n = Number.parseFloat(s)
         return _exactFraction(n, options)
       }
     },
