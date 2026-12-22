@@ -396,7 +396,7 @@ export const createRationalize = /* #__PURE__ */ factory(name, dependencies, ({
         if ((node.args[0].type === 'ParenthesisNode' ||
             node.args[0].type === 'OperatorNode') &&
             (node.args[1].type === 'ConstantNode')) { // Second operator: Constant
-          val = parseFloat(node.args[1].value)
+          val = Number.parseFloat(node.args[1].value)
           does = (val >= 2 && isInteger(val))
         }
       }
