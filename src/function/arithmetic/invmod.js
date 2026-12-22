@@ -55,7 +55,7 @@ export const createInvmod = /* #__PURE__ */ factory(name, dependencies, ({ typed
   }
 
   function invmodUnchecked (a, b) {
-    if (isZero(b)) return NaN // FIXME sometimes a return type violation
+    if (isZero(b)) return Number.NaN // FIXME sometimes a return type violation
     a = mod(a, b) // reduce the size of the problem
     const [gcd, inv] = xgcd(a, b).valueOf()
     if (!equalScalar(gcd, 1)) return NaN // FIXME ditto
