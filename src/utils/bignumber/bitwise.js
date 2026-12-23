@@ -359,7 +359,7 @@ export function leftShiftBigNumber (x, y) {
     return x
   }
   if (!x.isFinite() && !y.isFinite()) {
-    return new BigNumber(NaN)
+    return new BigNumber(Number.NaN)
   }
 
   // Math.pow(2, y) is fully precise for y < 55, and fast
