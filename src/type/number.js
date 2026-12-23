@@ -143,7 +143,7 @@ export const createNumber = /* #__PURE__ */ factory(name, dependencies, ({ typed
   //
   // into a number 2.3
   number.fromJSON = function (json) {
-    return parseFloat(json.value)
+    return Number.parseFloat(json.value)
   }
 
   return number
