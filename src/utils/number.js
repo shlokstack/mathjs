@@ -379,7 +379,7 @@ export function splitNumber (value) {
     .replace(/0*$/, '') // remove trailing zeros
     .split('')
     .map(function (d) {
-      return parseInt(d)
+      return Number.parseInt(d)
     })
 
   if (coefficients.length === 0) {
