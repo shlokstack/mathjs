@@ -298,7 +298,7 @@ export const createUnitClass = /* #__PURE__ */ factory(name, dependencies, ({
           value = parseFloat(valueStr)
         }
       } else { // number
-        value = parseFloat(valueStr)
+        value = Number.parseFloat(valueStr)
       }
 
       skipWhitespace() // Whitespace is not required here
