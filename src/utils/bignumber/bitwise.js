@@ -26,7 +26,7 @@ export function bitAndBigNumber (x, y) {
 
   const BigNumber = x.constructor
   if (x.isNaN() || y.isNaN()) {
-    return new BigNumber(NaN)
+    return new BigNumber(Number.NaN)
   }
 
   if (x.isZero() || y.eq(-1) || x.eq(y)) {
