@@ -90,7 +90,7 @@ export const createNumber = /* #__PURE__ */ factory(name, dependencies, ({ typed
         x = wordSizeSuffixMatch[1]
       }
       let num = Number(x)
-      if (isNaN(num)) {
+      if (Number.isNaN(num)) {
         throw new SyntaxError('String "' + x + '" is not a valid number')
       }
       if (wordSizeSuffixMatch) {
