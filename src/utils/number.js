@@ -451,7 +451,7 @@ export function toEngineering (value, precision) {
  *                                        decimal point. null by default.
  */
 export function toFixed (value, precision) {
-  if (isNaN(value) || !Number.isFinite(value)) {
+  if (Number.isNaN(Number(value)) || !Number.isFinite(value)) {
     return String(value)
   }
 
