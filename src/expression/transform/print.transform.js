@@ -17,7 +17,7 @@ export const createPrintTransform = /* #__PURE__ */ factory(name, dependencies, 
       const parts = x.slice(1).split('.')
       const result = parts.map(function (part) {
         if (!isNaN(part) && part.length > 0) {
-          return parseInt(part) - 1
+          return Number.parseInt(part) - 1
         } else {
           return part
         }
