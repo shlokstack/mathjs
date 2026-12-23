@@ -296,7 +296,7 @@ export function bitXor (x, y) {
 
   const BigNumber = x.constructor
   if (x.isNaN() || y.isNaN()) {
-    return new BigNumber(NaN)
+    return new BigNumber(Number.NaN)
   }
   if (x.isZero()) {
     return y
