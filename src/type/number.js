@@ -27,7 +27,7 @@ function getNonDecimalNumberParts (input) {
  * @returns {number} the number
  */
 function makeNumberFromNonDecimalParts (parts) {
-  const n = parseInt(parts.integerPart, parts.radix)
+  const n = Number.parseInt(parts.integerPart, parts.radix)
   let f = 0
   for (let i = 0; i < parts.fractionalPart.length; i++) {
     const digitValue = parseInt(parts.fractionalPart[i], parts.radix)
