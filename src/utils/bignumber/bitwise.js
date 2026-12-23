@@ -405,7 +405,7 @@ export function rightArithShiftBigNumber (x, y) {
       return new BigNumber(-1)
     }
     if (!x.isFinite()) {
-      return new BigNumber(NaN)
+      return new BigNumber(Number.NaN)
     }
     return new BigNumber(0)
   }
