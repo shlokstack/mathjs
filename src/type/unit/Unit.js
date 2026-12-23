@@ -295,7 +295,7 @@ export const createUnitClass = /* #__PURE__ */ factory(name, dependencies, ({
           // not all numbers can be turned in Fractions, for example very small numbers not
           value = new Fraction(valueStr)
         } catch (err) {
-          value = parseFloat(valueStr)
+          value = Number.parseFloat(valueStr)
         }
       } else { // number
         value = parseFloat(valueStr)
