@@ -265,7 +265,7 @@ export function format (value, options) {
     return 'Infinity'
   } else if (value === -Infinity) {
     return '-Infinity'
-  } else if (isNaN(value)) {
+  } else if (Number.isNaN(Number(value))) {
     return 'NaN'
   }
 
