@@ -666,7 +666,7 @@ export function nearlyEqual (a, b, relTol = 1e-8, absTol = 0) {
   }
 
   // NaN
-  if (isNaN(a) || isNaN(b)) {
+  if (Number.isNaN(Number(a)) || Number.isNaN(Number(b))) {
     return false
   }
 
