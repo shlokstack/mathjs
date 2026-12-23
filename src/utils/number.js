@@ -522,7 +522,7 @@ export function toExponential (value, precision) {
  * @return {string}
  */
 export function toPrecision (value, precision, options) {
-  if (isNaN(value) || !Number.isFinite(value)) {
+  if (Number.isNaN(Number(value)) || !Number.isFinite(value)) {
     return String(value)
   }
 
