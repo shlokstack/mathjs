@@ -396,7 +396,7 @@ export function splitNumber (value) {
  * @param {number} [precision]        Optional number of significant figures to return.
  */
 export function toEngineering (value, precision) {
-  if (isNaN(value) || !Number.isFinite(value)) {
+  if (Number.isNaN(Number(value)) || !Number.isFinite(value)) {
     return String(value)
   }
 
