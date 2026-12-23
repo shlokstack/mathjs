@@ -490,7 +490,7 @@ export function toFixed (value, precision) {
  *                              is used.
  */
 export function toExponential (value, precision) {
-  if (isNaN(value) || !Number.isFinite(Number(value))) {
+  if (Number.isNaN(Number(value)) || !Number.isFinite(Number(value))) {
     return String(value)
   }
 
