@@ -100,7 +100,7 @@ export const createRangeClass = /* #__PURE__ */ factory(name, dependencies, () =
     })
 
     const invalid = nums.some(function (num) {
-      return isNaN(num)
+      return Number.isNaN(num)
     })
     if (invalid) {
       return null
