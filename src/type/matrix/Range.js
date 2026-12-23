@@ -143,7 +143,7 @@ export const createRangeClass = /* #__PURE__ */ factory(name, dependencies, () =
       len = 0
     }
 
-    if (isNaN(len)) {
+    if (Number.isNaN(len)) {
       len = 0
     }
     return [len]
