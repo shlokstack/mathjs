@@ -79,7 +79,7 @@ export const createZeta = /* #__PURE__ */ factory(name, dependencies, ({ typed, 
       return new Complex(1)
     }
     if (s.im === Infinity || s.re === -Infinity) {
-      return new Complex(NaN, NaN)
+      return new Complex(Number.NaN, Number.NaN)
     }
 
     return zeta(s, value => value, s => Math.round(1.3 * 15 + 0.9 * Math.abs(s.im)), s => s.re)
