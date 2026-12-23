@@ -76,7 +76,7 @@ export const createNumber = /* #__PURE__ */ factory(name, dependencies, ({ typed
     },
 
     string: function (x) {
-      if (x === 'NaN') return NaN
+      if (x === 'NaN') return Number.NaN
       const nonDecimalNumberParts = getNonDecimalNumberParts(x)
       if (nonDecimalNumberParts) {
         return makeNumberFromNonDecimalParts(nonDecimalNumberParts)
