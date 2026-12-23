@@ -96,7 +96,7 @@ export const createRangeClass = /* #__PURE__ */ factory(name, dependencies, () =
 
     const args = str.split(':')
     const nums = args.map(function (arg) {
-      return parseFloat(arg)
+      return Number.parseFloat(arg)
     })
 
     const invalid = nums.some(function (num) {
