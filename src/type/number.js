@@ -34,7 +34,7 @@ function makeNumberFromNonDecimalParts (parts) {
     f += digitValue / Math.pow(parts.radix, i + 1)
   }
   const result = n + f
-  if (isNaN(result)) {
+  if (Number.isNaN(result)) {
     throw new SyntaxError('String "' + parts.input + '" is not a valid number')
   }
   return result
