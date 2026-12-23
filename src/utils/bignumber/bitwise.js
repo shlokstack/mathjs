@@ -395,7 +395,7 @@ export function rightArithShiftBigNumber (x, y) {
 
   const BigNumber = x.constructor
   if (x.isNaN() || y.isNaN() || (y.isNegative() && !y.isZero())) {
-    return new BigNumber(NaN)
+    return new BigNumber(Number.NaN)
   }
   if (x.isZero() || y.isZero()) {
     return x
